@@ -16905,6 +16905,25 @@
    "tour": "wta",
    "tourney": "IEB+ Argentina Open"
   },
+  "wta:186902": {
+   "best_of": 3,
+   "exp_aces_p1": 4.561990975073409,
+   "exp_aces_p2": 2.769336454852617,
+   "exp_games": 23.01536648553688,
+   "id": "186902",
+   "p1": "Laura Samson",
+   "p2": "Anastasia Zolotareva",
+   "p_over": 0.45593948795187095,
+   "p_p1": 0.6276062725329307,
+   "recorded": "2026-11-30T06:20:19.762542+00:00",
+   "result": null,
+   "round": "Round 1",
+   "start": "2026-12-01T05:00:00+00:00",
+   "surface": "Hard",
+   "total_line": 22.5,
+   "tour": "wta",
+   "tourney": "Quito Open"
+  },
   "wta:187371": {
    "best_of": 3,
    "dk": {

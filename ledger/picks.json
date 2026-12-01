@@ -16905,6 +16905,25 @@
    "tour": "wta",
    "tourney": "IEB+ Argentina Open"
   },
+  "wta:186865": {
+   "best_of": 3,
+   "exp_aces_p1": 2.186937951917975,
+   "exp_aces_p2": 2.4485983155194964,
+   "exp_games": 22.74759061447453,
+   "id": "186865",
+   "p1": "Greet Minnen",
+   "p2": "Sonay Kartal",
+   "p_over": 0.4292510061153147,
+   "p_p1": 0.2876191287765726,
+   "recorded": "2026-12-01T14:23:29.060555+00:00",
+   "result": null,
+   "round": "Round 2",
+   "start": "2026-12-02T05:00:00+00:00",
+   "surface": "Hard",
+   "total_line": 22.5,
+   "tour": "wta",
+   "tourney": "Open Angers Loire Tr\u00e9laz\u00e9"
+  },
   "wta:186902": {
    "best_of": 3,
    "exp_aces_p1": 4.561990975073409,

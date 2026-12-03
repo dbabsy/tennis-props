@@ -16985,7 +16985,13 @@
    "p_over": 0.4584280727401494,
    "p_p1": 0.6302729940632004,
    "recorded": "2026-12-01T18:20:19.527821+00:00",
-   "result": null,
+   "result": {
+    "clean": true,
+    "detail": "Final",
+    "games": 18.0,
+    "p1_won": true,
+    "score": "6.0-4.0 6.0-2.0"
+   },
    "round": "Round 2",
    "start": "2026-12-02T05:00:00+00:00",
    "surface": "Hard",

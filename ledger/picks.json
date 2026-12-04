@@ -16941,7 +16941,13 @@
    "p_over": 0.43819150723912986,
    "p_p1": 0.3390497122634626,
    "recorded": "2026-12-03T20:21:25.827019+00:00",
-   "result": null,
+   "result": {
+    "clean": true,
+    "detail": "Final",
+    "games": 28.0,
+    "p1_won": true,
+    "score": "4.0-6.0 6.0-3.0 6.0-3.0"
+   },
    "round": "Quarterfinal",
    "start": "2026-12-04T17:30:00+00:00",
    "surface": "Hard",

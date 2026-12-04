@@ -16999,6 +16999,25 @@
    "tour": "wta",
    "tourney": "Quito Open"
   },
+  "wta:186918": {
+   "best_of": 3,
+   "exp_aces_p1": 3.074834612089179,
+   "exp_aces_p2": 4.251188152856016,
+   "exp_games": 23.330414833759317,
+   "id": "186918",
+   "p1": "Anastasia Zolotareva",
+   "p2": "Darja Semenistaja",
+   "p_over": 0.47448196371595297,
+   "p_p1": 0.5491144505943195,
+   "recorded": "2026-12-04T18:20:22.608788+00:00",
+   "result": null,
+   "round": "Semifinal",
+   "start": "2026-12-05T05:00:00+00:00",
+   "surface": "Hard",
+   "total_line": 22.5,
+   "tour": "wta",
+   "tourney": "Quito Open"
+  },
   "wta:187371": {
    "best_of": 3,
    "dk": {

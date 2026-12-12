@@ -17452,6 +17452,25 @@
    "total_line": 22.5,
    "tour": "wta",
    "tourney": "FAGE WTA Finals Indian Wells"
+  },
+  "wta:187594": {
+   "best_of": 3,
+   "exp_aces_p1": 2.7750559497055525,
+   "exp_aces_p2": 1.285977627469918,
+   "exp_games": 22.710880628887335,
+   "id": "187594",
+   "p1": "Elsa Jacquemot",
+   "p2": "Sara Sorribes Tormo",
+   "p_over": 0.4431511357019998,
+   "p_p1": 0.38338785762643784,
+   "recorded": "2026-12-12T20:20:22.278545+00:00",
+   "result": null,
+   "round": "Round 1",
+   "start": "2026-12-14T05:00:00+00:00",
+   "surface": "Hard",
+   "total_line": 22.5,
+   "tour": "wta",
+   "tourney": "Open BLS de Limoges"
   }
  }
 }

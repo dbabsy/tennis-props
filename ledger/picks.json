@@ -17502,6 +17502,25 @@
    "total_line": 22.5,
    "tour": "wta",
    "tourney": "Open BLS de Limoges"
+  },
+  "wta:187617": {
+   "best_of": 3,
+   "exp_aces_p1": 3.3363079827208213,
+   "exp_aces_p2": 6.501415092473859,
+   "exp_games": 22.90069482694911,
+   "id": "187617",
+   "p1": "Zhang Shuai",
+   "p2": "Ekaterina Alexandrova",
+   "p_over": 0.4463977299975842,
+   "p_p1": 0.3501409804106947,
+   "recorded": "2026-12-18T18:20:24.097234+00:00",
+   "result": null,
+   "round": "Semifinal",
+   "start": "2026-12-19T15:30:00+00:00",
+   "surface": "Hard",
+   "total_line": 22.5,
+   "tour": "wta",
+   "tourney": "Open BLS de Limoges"
   }
  }
 }

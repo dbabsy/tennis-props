@@ -8889,7 +8889,13 @@
    "p_over": 0.4489000994486293,
    "p_p1": 0.770047538161168,
    "recorded": "2027-01-01T08:20:35.287444+00:00",
-   "result": null,
+   "result": {
+    "clean": false,
+    "detail": "Final",
+    "games": 30.0,
+    "p1_won": true,
+    "score": "6.0-3.0 5.0-7.0 6.0-3.0"
+   },
    "round": "Qualifying 1st Round",
    "start": "2027-01-03T05:00:00+00:00",
    "surface": "Hard",
@@ -18121,7 +18127,13 @@
    "p_over": 0.46694819754666167,
    "p_p1": 0.45410551066273974,
    "recorded": "2027-01-01T06:20:34.032297+00:00",
-   "result": null,
+   "result": {
+    "clean": true,
+    "detail": "Final",
+    "games": 36.0,
+    "p1_won": true,
+    "score": "4.0-6.0 7.0-6.0 7.0-6.0"
+   },
    "round": "Qualifying Final",
    "start": "2027-01-02T01:30:00+00:00",
    "surface": "Hard",
